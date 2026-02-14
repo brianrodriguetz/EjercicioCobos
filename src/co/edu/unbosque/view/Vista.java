@@ -8,12 +8,12 @@ public class Vista {
     private Scanner sc = new Scanner(System.in);
 
     public String pedirRol() {
-        System.out.print("Ingrese su rol (DOCTOR / ENFERMERO): ");
+        System.out.print("Digite su rol (DOCTOR o ENFERMERO): ");
         return sc.nextLine().trim().toUpperCase();
     }
 
     public int menuDoctor() {
-        System.out.println("\n--- MENÚ DOCTOR ---");
+        System.out.println("\n MENÚ DOCTOR ");
         System.out.println("1. Registrar paciente");
         System.out.println("2. Listar pacientes");
         System.out.println("3. Actualizar diagnóstico");
@@ -25,7 +25,7 @@ public class Vista {
     }
 
     public int menuEnfermero() {
-        System.out.println("\n--- MENÚ ENFERMERO ---");
+        System.out.println("\n-- MENÚ ENFERMERO --");
         System.out.println("1. Registrar paciente");
         System.out.println("0. Salir");
         System.out.print("Opción: ");
